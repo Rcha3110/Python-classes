@@ -1,8 +1,12 @@
-from threading import Thread, current_thread
+from threading import Thread, current_thread, Lock
 from time import sleep
+
+
+lock = Lock()
 
 class ATM(Thread):
     def run(self):
+        lock.acquire()
         print(current_thread().name, "has entered the atm")
         sleep(1)
         print(current_thread().name, "has inserted the card")
@@ -12,6 +16,7 @@ class ATM(Thread):
         print(current_thread().name, "has withdrawn the cash")
         sleep(1)
         print(current_thread().name, "has left the atm")
+        lock.release()
 p1 = ATM(name="person1")
 p2 = ATM(name="person2")
 p3 = ATM(name="person3")
