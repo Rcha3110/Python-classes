@@ -20,7 +20,14 @@ class ATM(Thread):
 p1 = ATM(name="person1")
 p2 = ATM(name="person2")
 p3 = ATM(name="person3")
+pm = ATM(name="Prime Minister")
+cm = ATM(name="Chief Minister")
+pm.start()
+pm.join()
+cm.start()
+cm.join()
 p1.start()
 p2.start()
 p3.start()
+
 
