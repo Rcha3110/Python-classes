@@ -95,3 +95,32 @@ arr = [1,2,3,4,5]
 print(6 in arr)
 s = "Hello"
 print("l" in s)
+
+''' a = 101
+b = 0o10
+print(a + b) why is the output 109
+
+The `0o` prefix tells Python that the number is written in **octal** (base 8), not decimal.
+
+So `0o10` means:
+
+```
+1 × 8¹ + 0 × 8⁰ = 8
+```
+
+Then:
+
+```python
+a + b = 101 + 8 = 109
+```
+
+**Other prefixes for reference**
+
+| Prefix | Base | Example | Decimal value |
+|--------|------|---------|---------------|
+| `0b` | Binary (2) | `0b10` | 2 |
+| `0o` | Octal (8) | `0o10` | 8 |
+| `0x` | Hexadecimal (16) | `0x10` | 16 |
+| none | Decimal (10) | `10` | 10 |
+
+You can check this yourself with `print(0o10)`, which outputs `8`. Also note that octal digits only go from 0 to 7, so something like `0o18` would raise a `SyntaxError`.'''
