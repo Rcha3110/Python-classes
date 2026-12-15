@@ -41,3 +41,7 @@ if __name__ == '__main__':
     print(a >= b) #print(a > b) or (a==b)
     print(a <= b) #print(a < b) or (a==b)
 
+    #-------------CONDITIONAL OPERATOR-------------------
+    #MULTIPLE CONDITIONS CAN BE WRITTEN 
+    print((a < b) or (a > c) or (a >=c))  
+    print((a < b) and (a>c) and (a == c))
