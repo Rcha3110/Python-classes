@@ -1,6 +1,7 @@
 import __main__
 
 if __name__ == '__main__':
+    #---------------ARITHEMATIC OPERATORS----------------------------
     a = 5
     b = 7
     print(a+b)
@@ -25,4 +26,18 @@ if __name__ == '__main__':
     print(c)
     c %= 10
     print(c)
+    c **= 4
+    print(c)
+
+    #--------------COMPARISON OPERATOR-------------------
+    #RETURNS OUTPUT IN BOOLEAN MANNER 
+    a = 10
+    b = 5
+    c = 10
+    print(a == b)
+    print(a != b)
+    print(a > b)
+    print(a < b)
+    print(a >= b) #print(a > b) or (a==b)
+    print(a <= b) #print(a < b) or (a==b)
 
