@@ -89,3 +89,9 @@ In a single script or code block the compiler may merge identical constants, so 
 Mutable objects behave differently: two lists with equal contents are never the same object unless you assign one to the other (f = e).
 
 Also, your code has inconsistent indentation (the lines after the first are indented), which will raise an IndentationError if you run it exactly as pasted. '''
+
+#------------------MEMBERSHIP OPERATOR-------------------
+arr = [1,2,3,4,5]
+print(6 in arr)
+s = "Hello"
+print("l" in s)
