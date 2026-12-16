@@ -1,6 +1,6 @@
 import __main__
 if __name__=='__main__':
-    n= int(input("Enter marks: "))
+    n= 69
     if n>=85:
         print("distinction")
     elif n >= 60:
@@ -34,3 +34,12 @@ else:
     else:
         print(c)
 #try tracing when you're not able to understand with various places. It works.
+i = 0
+# for i in range(1000): #--> helper function
+#     print(i)
+for i in range(5,5,1):
+    print(i)
+for i in range(5,1,-2):
+    print(i)
+for i in range(5):
+    print(i)
