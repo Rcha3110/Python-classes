@@ -19,3 +19,18 @@ print(result)
 marks = 7
 res = "dist" if marks >=85 else "first" if marks >=60 else "second" if marks >=45 else "just pass" if marks >=35 else "fail"
 print(res)
+#----------------------------NESTED IF-ELSE CONDITION---------------------
+a = 12
+b = 6
+c = 90
+if a > b:
+    if a > c:
+        print(a)
+    else:
+        print(c)
+else:
+    if b > c:
+        print(b)
+    else:
+        print(c)
+#try tracing when you're not able to understand with various places. It works.
