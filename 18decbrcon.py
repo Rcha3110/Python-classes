@@ -1,0 +1,22 @@
+import __main__
+if __name__=="__main__":
+    for i in range(1,10):
+        if i == 5:
+            pass   # when we want to do nothing (not to give any output), then we use pass - it's just a placeholder.
+        print(i)
+    for i in range(1,10):
+            if i == 5:
+                continue   # skips the current iteration and continues to execute next iteration 
+            print(i)
+    for i in range(1,10):
+            if i == 5:
+                break   # skips the entire loop
+            print(i)
+    for i in range(1,10):
+                if i == 5:
+                    pass
+                print(i)
+    else:           # for else -> when the condition goes false, it goes to else and executes it. Else belongs to for loop here. If continue is use it doesnt affect the loop but if break is used it skips else condition also.
+        print("loop ended")     # inside for condition is there na if i - 4 print 4 but after execution of everything the condition would be false. so that time else is executed
+       
+
