@@ -6,7 +6,7 @@ if __name__=="__main__":
         print(i)
     for i in range(1,10):
             if i == 5:
-                continue   # skips the current iteration and continues to execute next iteration 
+                continue   # skips the current iteration and continues to execute next i  teration 
             print(i)
     for i in range(1,10):
             if i == 5:
@@ -18,5 +18,20 @@ if __name__=="__main__":
                 print(i)
     else:           # for else -> when the condition goes false, it goes to else and executes it. Else belongs to for loop here. If continue is use it doesnt affect the loop but if break is used it skips else condition also.
         print("loop ended")     # inside for condition is there na if i - 4 print 4 but after execution of everything the condition would be false. so that time else is executed
-       
+    print("--------------------")   
+    for i in range(5):
+        for j in range(5):
+             print("*",end=" ")
+        print()   
+    print("--------------------") 
+    for i in range(5):
+            for j in range(5):
+                 print(j,end=" ")
+            print() 
+    print("--------------------") 
+    for i in range(5):
+        for j in range(5):
+            print(i,end=" ")
+        print()    
+
 
