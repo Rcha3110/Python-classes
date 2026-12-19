@@ -1,7 +1,7 @@
 import __main__
 if __name__=="__main__":
     for i in range(1,10):
-        if i == 5:
+        if i ==              5:
             pass   # when we want to do nothing (not to give any output), then we use pass - it's just a placeholder.
         print(i)
     for i in range(1,10):
@@ -21,7 +21,7 @@ if __name__=="__main__":
     print("--------------------")   
     for i in range(5):
         for j in range(5):
-             print("*",end=" ")
+            print("*",end=" ")
         print()   
     print("--------------------") 
     for i in range(5):
@@ -33,5 +33,11 @@ if __name__=="__main__":
         for j in range(5):
             print(i,end=" ")
         print()    
-
+    print("--------------------") 
+    rows = int(input("Enter rows: "))
+    for i in range(1,rows+1):
+        for j in range(1,i+1):
+            print("*",end=" ")
+        print()    
+            
 
