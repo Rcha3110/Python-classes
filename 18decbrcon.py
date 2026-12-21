@@ -1,7 +1,7 @@
 import __main__
 if __name__=="__main__":
     for i in range(1,10):
-        if i ==              5:
+        if i == 5:
             pass   # when we want to do nothing (not to give any output), then we use pass - it's just a placeholder.
         print(i)
     for i in range(1,10):
