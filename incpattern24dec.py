@@ -66,3 +66,19 @@ if __name__=="__main__":
                 print(chr(k+32), end=" ")
             k+=1
         print()
+    print("===============christmas triangle=================")
+    rows = 5
+    for i in range(1, rows+1):
+        for j in range(1, rows-i+1):
+            print("",end=" ")
+        for j in range(1,i+1):
+            print("*",end=" ")
+        print()
+    print("=================reverse right angle triangle from right=========")
+    rows = 5
+    for i in range(1, rows+1):
+        for j in range(1, i):
+            print(" ", end=" ")
+        for j in range(1, rows+2- i):
+            print("*", end=" ")
+        print()
