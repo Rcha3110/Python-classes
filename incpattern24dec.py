@@ -82,3 +82,17 @@ if __name__=="__main__":
         for j in range(1, rows+2- i):
             print("*", end=" ")
         print()
+    print("================123345456756789=================")
+    rows=5
+    for i in range(1, rows+1):
+        k=i
+        for j in range(1, i+1):
+            print(k, end=" ")
+            k+=1
+        print()
+    print("=============or---->")
+    rows=5
+    for i in range(1, rows+1):
+        for j in range(i, i*2):
+            print(j, end=" ")
+        print()
