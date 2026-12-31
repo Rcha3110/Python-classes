@@ -28,15 +28,15 @@ if __name__=="__main__":
             if i==1 and j%3==0 or (i==0 and j%3!=0) or (i-j==2) or (i+j==8) :
                 print("*", end=" ")
             elif i==2 and j==1:
-                print("T",end=" ")
+                print("R",end=" ")
             elif i ==2 and j==2:
-                print("R", end=" ")
+                print("C", end=" ")
             elif i ==2 and j==3:
-                print("U",end=" ")
+                print("H",end=" ")
             elif i ==2 and j==4:
-                print("M",end=" ")
+                print("A",end=" ")
             elif i ==2 and j==5:
-                print("P",end=" ")
+                print(" ",end=" ")
             else:
                 print(" ", end=" ")
         print(" ", end=" ")
@@ -44,15 +44,15 @@ if __name__=="__main__":
             if i==1 and j%3==0 or (i==0 and j%3!=0) or (i-j==2) or (i+j==8) :
                 print("*", end=" ")
             elif i==2 and j==1:
-                print("C",end=" ")
+                print("H",end=" ")
             elif i ==2 and j==2:
-                print("H", end=" ")
+                print("E", end=" ")
             elif i ==2 and j==3:
-                print("I",end=" ")
+                print("M",end=" ")
             elif i ==2 and j==4:
-                print("N",end=" ")
+                print("I",end=" ")
             elif i ==2 and j==5:
-                print("A",end=" ")
+                print(" ",end=" ")
             else:
                 print(" ", end=" ")
         print()
@@ -75,4 +75,14 @@ if __name__=="__main__":
             print(i, end=" ")
         else:
             print(i)
+    print()
+    print("-----Another approach--------")
+    n=int(input("Enter a number: "))
+    for i in range(1,n+1):
+        if i%2!=0:
+            print(i, i+1)
+    print("Approach3")
+    n=int(input("Enter a number: "))
+    for i in range(1,n+1,2):
+        print(i, i+1)
     print()
